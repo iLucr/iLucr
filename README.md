@@ -1,21 +1,18 @@
 <p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Luciano Raniery. I make public services easier to use. Woodcut print of a person in the Brazilian backlands pointing at a constellation shaped like a mouse cursor." />
+  <img src="./assets/hero.svg" width="100%" alt="Luciano Raniery. I make public services easier to use. ASCII art of a spinning ringed planet and a spaceship shaped like a mouse cursor." />
 </p>
 
-> Someone in Canindé<br>
-> has a paper left to file,<br>
-> a bus to catch, a child in tow,<br>
-> and walked at least a mile.<br>
-> I build the screen in front of them.<br>
-> I want it worth their while.
+> Incoming signal.<br>
+> Origin: Canindé, Ceará, Brazil.<br>
+> Message: "I need a document from city hall and I have ten minutes on my phone."
 
-I'm a front-end developer at the city hall of Canindé, in Ceará, Brazil. I design and code the systems people use to get things done with their local government: clear layouts, fast pages, and buttons that do what they say.
+I'm the front-end developer on this end of the line. I work at the city hall of Canindé, where I design and code the systems people use to get things done with their local government: clear layouts, fast pages, and buttons that do what they say.
 
-The verse and the prints come from **cordel**, the woodcut-covered booklets that are hung on a string and sold at street markets here in the Northeast. They were made so anyone could pick one up and follow the story. I try to build interfaces the same way.
+In a good sci-fi film, someone presses a button and the ship just responds. I think a city hall website should too.
 
-## Projects on the string
+## Projects through the window
 
-<p align="center"><img src="./assets/payments.svg" width="33.3%" alt="Payment Tracking, a woodcut of a paper document in a hat walking to its next department" /><a href="https://github.com/iLucr/Sistema-de-cinema-PHP"><img src="./assets/cinema.svg" width="33.3%" alt="Sistema de Cinema, a woodcut of an audience watching a star on a movie screen" /></a><a href="https://github.com/iLucr/Tutorial-IP-tables"><img src="./assets/firewall.svg" width="33.3%" alt="Tutorial IPTables, a woodcut of a burning brick wall with a locked gate" /></a></p>
+<p align="center"><img src="./assets/payments.svg" width="33.3%" alt="Payment Tracking, ASCII art of a robot delivering an approved document" /><a href="https://github.com/iLucr/Sistema-de-cinema-PHP"><img src="./assets/cinema.svg" width="33.3%" alt="Sistema de Cinema, ASCII art of aliens watching a flying saucer film" /></a><a href="https://github.com/iLucr/Tutorial-IP-tables"><img src="./assets/firewall.svg" width="33.3%" alt="Tutorial IPTables, ASCII art of a base under a force field that stops meteors" /></a></p>
 
 **Payment Tracking.** An internal city hall system that registers payment files and shows which department has each one, until it is archived. I did the design, the code and the infrastructure, and every department uses it. Built with HTML, CSS, JavaScript and Firebase. The code is private.
 
@@ -23,15 +20,14 @@ The verse and the prints come from **cordel**, the woodcut-covered booklets that
 
 **[Tutorial IPTables](https://github.com/iLucr/Tutorial-IP-tables).** How to set up a firewall on Ubuntu Server, step by step, with a video walkthrough. Uses Linux, iptables and VirtualBox.
 
-## Tools in the type case
+## Tools on the console
 
 <p align="center">
-  <img src="./assets/tools.svg" width="100%" alt="HTML, CSS, Sass, JavaScript, TypeScript, React, React Native, Node, Firebase, PHP, MySQL, Bootstrap, Linux and Git, set as wood type blocks" />
+  <img src="./assets/tools.svg" width="100%" alt="HTML, CSS, Sass, JavaScript, TypeScript, React, React Native, Node, Firebase, PHP, MySQL, Bootstrap, Linux and Git, as buttons on an ASCII control panel" />
 </p>
 
-## Got a story to print?
+## Make contact
 
 I'm open to front-end roles in Fortaleza or remote, and to freelance work anywhere. I'm happiest on teams that care about the person on the other side of the screen.
 
-<a href="https://www.linkedin.com/in/luciano-raniery-341362429"><img src="./assets/contact.svg" width="320" alt="Let's talk on LinkedIn" /></a>
-
+<a href="https://www.linkedin.com/in/luciano-raniery-341362429"><img src="./assets/contact.svg" width="320" alt="Open a channel on LinkedIn" /></a>
