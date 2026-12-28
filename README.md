@@ -20,10 +20,22 @@ In a good sci-fi film, someone presses a button and the ship just responds. I th
 
 **[Tutorial IPTables](https://github.com/iLucr/Tutorial-IP-tables).** How to set up a firewall on Ubuntu Server, step by step, with a video walkthrough. Uses Linux, iptables and VirtualBox.
 
+## Games on the recreation deck
+
+<p align="center"><a href="https://github.com/iLucr/galeao-negro"><img src="./assets/galeao.svg" width="33.3%" alt="Galeão Negro, ASCII art of a pirate galleon at sea" /></a><a href="https://github.com/iLucr/duelo-de-varinhas"><img src="./assets/varinhas.svg" width="33.3%" alt="Duelo de Varinhas, ASCII art of two wizards whose spells collide" /></a><a href="https://github.com/iLucr/patrulha-do-sangue"><img src="./assets/patrulha.svg" width="33.3%" alt="Patrulha do Sangue, ASCII art of a white blood cell throwing antibodies at a virus" /></a></p>
+
+Three browser games drawn entirely in ASCII. Each one is a single HTML file with no dependencies, rendered with WebGL and playable by keyboard or touch. They are in Portuguese.
+
+**[Galeão Negro](https://github.com/iLucr/galeao-negro).** Sail a pirate galleon at night. Catch the wind, fire the cannons and slow down in time to reach the treasure.
+
+**[Duelo de Varinhas](https://github.com/iLucr/duelo-de-varinhas).** A wizard duel in a castle courtyard, with fire, ice and lightning spells that light up the ground as they fly.
+
+**[Patrulha do Sangue](https://github.com/iLucr/patrulha-do-sangue).** A biology game. You play a white blood cell guarding the oxygen on its way from the lungs to the organs.
+
 ## Tools on the console
 
 <p align="center">
-  <img src="./assets/tools.svg" width="100%" alt="HTML, CSS, Sass, JavaScript, TypeScript, React, React Native, Node, Firebase, PHP, MySQL, Bootstrap, Linux and Git, as buttons on an ASCII control panel" />
+  <img src="./assets/tools.svg" width="100%" alt="HTML, CSS, Sass, JavaScript, TypeScript, React, React Native, Node, Firebase, PHP, MySQL, Bootstrap, WebGL, Linux and Git, as buttons on an ASCII control panel" />
 </p>
 
 ## Make contact
